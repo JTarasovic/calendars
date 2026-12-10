@@ -11,7 +11,7 @@ BEGIN:VEVENT
 SUMMARY:Beaver and Nutria: Trapping
 DTSTART;VALUE=DATE:20251115
 DTEND;VALUE=DATE:20260401
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:DE86E9D4-DD59-567B-B9BF-250A957F6A1A
 DESCRIPTION:Hours:\n\n\n\nNotes:\n\n\n\nLimits:\n\nDaily limit: Any number
  \nPossession limit: Any number\n\nAllowed Methods:\n\n- Traps must have sm
@@ -35,7 +35,7 @@ DESCRIPTION:Hours:\n\n\n\nNotes:\n\n\n\nLimits:\n\nDaily limit: Any number
  c roadways.\n- Traps may not be placed or set before midnight of the first
   day of the applicable trapping season and must be removed by midnight of 
  the last day of the applicable trapping season.\n-
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/beaver-nutria-tr
@@ -75,7 +75,7 @@ BEGIN:VEVENT
 SUMMARY:Turkey: Archery
 DTSTART;VALUE=DATE:20251126
 DTEND;VALUE=DATE:20260116
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:3544132B-8118-582E-B3C1-1CAD04B090F8
 DESCRIPTION:Hours:\n\nOne-half hour before sunrise to one-half hour after 
  sunset\n\nNotes:\n\n\n\nLimits:\n\nTwo turkeys of either sex (archery and 
@@ -89,7 +89,7 @@ DESCRIPTION:Hours:\n\nOne-half hour before sunrise to one-half hour after
  unting deer or turkeys during the archery season may not be in possession 
  of a firearm. Some exceptions apply. See 3 CSR 10-7.432 and 3 CSR 10-7.455
   of the Wildlife Code of Missouri.
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/turkey-archery
@@ -115,7 +115,7 @@ BEGIN:VEVENT
 SUMMARY:Coyote: Hunting
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:2BF38358-0839-5C1B-AECE-DBB5AFAAF4E6
 DESCRIPTION:Hours:\n\nCoyotes may not be taken during the daylight hours f
  rom April 1 through the day prior to the beginning of the Spring Turkey Hu
@@ -166,7 +166,7 @@ DESCRIPTION:Hours:\n\nCoyotes may not be taken during the daylight hours f
  the daylight hours of the Antlerless portion of Deer Season in open counti
  es\n- during the daylight hours of the CWD portion of Deer Season in open 
  counties
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/coyote-hunting
@@ -233,7 +233,7 @@ BEGIN:VEVENT
 SUMMARY:Light Goose Conservation Order
 DTSTART;VALUE=DATE:20260207
 DTEND;VALUE=DATE:20260501
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:B6AB05EB-CA74-5445-9622-D30FE60F7286
 DESCRIPTION:Hours:\n\nOne-half hour before sunrise to one-half hour after 
  sunset\n\nNotes:\n\nHunting is limited to snow geese\, blue geese\, and Ro
@@ -253,7 +253,7 @@ DESCRIPTION:Hours:\n\nOne-half hour before sunrise to one-half hour after
   other type of low-floating device that conceals the hunter beneath the su
  rface of the water\n- Any sighting device that casts a beam of light on th
  e game\n- Night vision or thermal imagery equipment\n- Live decoys\n- Bait
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/light-goose-cons
@@ -289,7 +289,7 @@ BEGIN:VEVENT
 SUMMARY:Turkey: Spring: Youth (ages 6-15)
 DTSTART;VALUE=DATE:20260411
 DTEND;VALUE=DATE:20260413
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:0EE51ECF-0BB8-5DC4-A827-5BC70FB31587
 DESCRIPTION:Hours:\n\nOne-half hour before sunrise to sunset\n\nNotes:\n\n
  Youth hunters who are age 6-15 on opening day may hunt.\nYouth may also hu
@@ -313,7 +313,7 @@ DESCRIPTION:Hours:\n\nOne-half hour before sunrise to sunset\n\nNotes:\n\n
   the bait. A hunter can be in violation even if he or she did not know an 
  area was or is baited. It is illegal to place bait in a way that causes ot
  hers to be in violation of the baiting rule.
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/turkey-spring-yo
@@ -352,7 +352,7 @@ BEGIN:VEVENT
 SUMMARY:Turkey: Spring
 DTSTART;VALUE=DATE:20260420
 DTEND;VALUE=DATE:20260511
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:E3F68867-3724-5C8E-AF15-A2B27E134605
 DESCRIPTION:Hours:\n\nHalf hour before sunrise to 1 p.m. Central Daylight 
  Time on public lands and from 1/2 hour before sunrise to sunset on private
@@ -376,7 +376,7 @@ DESCRIPTION:Hours:\n\nHalf hour before sunrise to 1 p.m. Central Daylight
  it. A hunter can be in violation even if he or she did not know an area wa
  s or is baited. It is illegal to place bait in a way that causes others to
   be in violation of the baiting rule.
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/turkey-spring
@@ -415,7 +415,7 @@ BEGIN:VEVENT
 SUMMARY:Groundhog: Hunting
 DTSTART;VALUE=DATE:20260511
 DTEND;VALUE=DATE:20261216
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:40FFBEE7-5B19-511A-8E9D-629C440332F0
 DESCRIPTION:Hours:\n\n\n\nNotes:\n\nGroundhog pelts may be possessed and s
  old throughout the year.\n\nLimits:\n\nDaily limit: Any number\nPossession
@@ -455,7 +455,7 @@ DESCRIPTION:Hours:\n\n\n\nNotes:\n\nGroundhog pelts may be possessed and s
   a firearm\, bow\, or other implement used to take wildlife.\n- You may no
  t possess night vision or thermal imagery equipment while carrying a firea
  rm\, bow\, or other implement used to take wildlife.
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/groundhog-huntin
@@ -511,7 +511,7 @@ BEGIN:VEVENT
 SUMMARY:Squirrel: Hunting
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20270216
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:4A962FAE-A734-51B0-B73C-E8DB59B947FC
 DESCRIPTION:Hours:\n\n\n\nNotes:\n\n\n\nLimits:\n\nDaily limit: 10\nPosses
  sion limit: 20\n\nAllowed Methods:\n\n- Longbow\, compound bow\, or recurv
@@ -564,7 +564,7 @@ DESCRIPTION:Hours:\n\n\n\nNotes:\n\n\n\nLimits:\n\nDaily limit: 10\nPosses
  n: During the November portion\, dogs may not be used during daylight hour
  s in Butler\, Carter\, Dent\, Iron\, Madison\, Oregon\, Reynolds\, Ripley
  \, Shannon\, and Wayne counties.
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/squirrel-hunting
@@ -633,7 +633,7 @@ BEGIN:VEVENT
 SUMMARY:Bullfrog and Green Frog: Hunting
 DTSTART;VALUE=DATE:20260630
 DTEND;VALUE=DATE:20261101
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:07413288-2203-5DEE-960D-236A9F55706C
 DESCRIPTION:Hours:\n\nSeason opens at sunset on opening day. Check sunrise
   and sunset times in your area.\n\nNotes:\n\nOnly the daily limit may be p
@@ -645,7 +645,7 @@ DESCRIPTION:Hours:\n\nSeason opens at sunset on opening day. Check sunrise
  aring\n- Grabbing\n- Pole and line\n- Artificial lights\n\nProhibited Meth
  ods:\n\n- You may not possess night vision or thermal imagery equipment wh
  ile carrying a firearm\, bow\, or other implement used to take wildlife.
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/bullfrog-green-f
@@ -673,7 +673,7 @@ BEGIN:VEVENT
 SUMMARY:Opossum: Hunting and Trapping
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20261016
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:28B50418-9210-57D5-9C2C-A5A9B1AA95FA
 DESCRIPTION:Hours:\n\n\n\nNotes:\n\nExtended trapping season on private la
  nd from March 1 to April 14.\n\nLimits:\n\nDaily limit: Any number\nPosses
@@ -738,7 +738,7 @@ DESCRIPTION:Hours:\n\n\n\nNotes:\n\nExtended trapping season on private la
  ys.\n- Traps may not be placed or set before midnight of the first day of 
  the applicable trapping season and must be removed by midnight of the last
   day of the applicable trapping season.\n-
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/opossum-hunting-
@@ -824,7 +824,7 @@ BEGIN:VEVENT
 SUMMARY:Raccoon: Hunting and Trapping
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20261016
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:52A26EC7-C54F-5107-B12F-B193DC6F1F5F
 DESCRIPTION:Hours:\n\n\n\nNotes:\n\nArtificial lights are allowed when hun
  ting raccoons if raccoons are treed with the aid of dogs.\nFrom August 1 t
@@ -892,7 +892,7 @@ DESCRIPTION:Hours:\n\n\n\nNotes:\n\nArtificial lights are allowed when hun
   or set before midnight of the first day of the applicable trapping season
   and must be removed by midnight of the last day of the applicable trappin
  g season.\n-
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/raccoon-hunting-
@@ -980,7 +980,7 @@ BEGIN:VEVENT
 SUMMARY:Striped Skunk: Hunting and Trapping
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20261016
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:37CAC099-EB3F-58E8-BED0-C9529087E2CB
 DESCRIPTION:Hours:\n\n\n\nNotes:\n\nExtended trapping season on private la
  nd from March 1 to April 14.\n\nLimits:\n\nDaily limit: Any number\nPosse
@@ -1045,7 +1045,7 @@ DESCRIPTION:Hours:\n\n\n\nNotes:\n\nExtended trapping season on private la
  ays.\n- Traps may not be placed or set before midnight of the first day of
   the applicable trapping season and must be removed by midnight of the las
  t day of the applicable trapping season.\n-
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/striped-skunk-hu
@@ -1131,7 +1131,7 @@ BEGIN:VEVENT
 SUMMARY:Common Snipe: Hunting
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20261217
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:20ACBBF8-975A-559B-B60C-1E8A80E5C752
 DESCRIPTION:Hours:\n\nOne-half hour before sunrise to sunset\n\nNotes:\n\n
  \n\nLimits:\n\nDaily limit: 8\nPossession limit: 24\n\nAllowed Methods:\n
@@ -1151,7 +1151,7 @@ DESCRIPTION:Hours:\n\nOne-half hour before sunrise to sunset\n\nNotes:\n\n
   the surface of the water\n- Electronic calls or electronically activated 
  calls\n- Any sighting device that casts a beam of light on the game\n- Nig
  ht vision or thermal imagery equipment\n- Live decoys\n- Bait
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/common-snipe-hun
@@ -1186,7 +1186,7 @@ BEGIN:VEVENT
 SUMMARY:Dove: Hunting
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20261130
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:0B327A18-2B68-5EE0-BBE1-8DA1993F6407
 DESCRIPTION:Hours:\n\nOne-half hour before sunrise to sunset\n\nNotes:\n\n
  \n\nLimits:\n\nDaily limit: 15\nPossession limit: 45\nCombined total of al
@@ -1207,7 +1207,7 @@ DESCRIPTION:Hours:\n\nOne-half hour before sunrise to sunset\n\nNotes:\n\n
  c calls or electronically activated calls\n- Any sighting device that cast
  s a beam of light on the game\n- Night vision or thermal imagery equipment
  \n- Live decoys\n- Bait
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/dove-hunting
@@ -1242,7 +1242,7 @@ BEGIN:VEVENT
 SUMMARY:Sora and Virginia Rails: Hunting
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20261110
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:176AF548-856D-55D8-9EC8-0D9CBB845E4E
 DESCRIPTION:Hours:\n\nOne half-hour before sunrise to sunset\n\nNotes:\n\n
  \n\nLimits:\n\nDaily limit: 25\nPossession limit: 75\nCombine total of all
@@ -1263,7 +1263,7 @@ DESCRIPTION:Hours:\n\nOne half-hour before sunrise to sunset\n\nNotes:\n\n
  c calls or electronically activated calls\n- Any sighting device that cast
  s a beam of light on the game\n- Night vision or thermal imagery equipment
  \n- Live decoys\n- Bait
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/sora-virginia-ra
@@ -1299,7 +1299,7 @@ BEGIN:VEVENT
 SUMMARY:Teal: Hunting
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260921
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:7489C5F5-8C60-58E0-AEC3-B922D67653BE
 DESCRIPTION:Hours:\n\nSunrise to sunset\n\nNotes:\n\nYou may hunt blue-win
  ged teal\, green-winged teal\, and cinnamon teal.\nNorthern shoveler\, nor
@@ -1321,7 +1321,7 @@ DESCRIPTION:Hours:\n\nSunrise to sunset\n\nNotes:\n\nYou may hunt blue-win
  eath the surface of the water\n- Electronic calls or electronically activa
  ted calls\n- Any sighting device that casts a beam of light on the game\n-
   Night vision or thermal imagery equipment\n- Live decoys\n- Bait
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/teal-hunting
@@ -1357,7 +1357,7 @@ BEGIN:VEVENT
 SUMMARY:Deer: Archery
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20261114
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:EA6B700E-CA77-5E71-937C-71296C1D1B07
 DESCRIPTION:Hours:\n\nOne-half hour before sunrise to one-half hour after 
  sunset\n\nNotes:\n\n\n\nLimits:\n\nMissouri Residents\n- You may take two 
@@ -1391,7 +1391,7 @@ DESCRIPTION:Hours:\n\nOne-half hour before sunrise to one-half hour after
  \n- Archers hunting deer or turkeys during the archery season may not be i
  n possession of a firearm. Some exceptions apply. See 3 CSR 10-7.432 and 3
   CSR 10-7.455 of the Wildlife Code of Missouri.
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/deer-archery
@@ -1445,7 +1445,7 @@ BEGIN:VEVENT
 SUMMARY:Turkey: Archery
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20261114
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:92E5F347-7F6B-5732-8CFE-F29466FD0012
 DESCRIPTION:Hours:\n\nOne-half hour before sunrise to one-half hour after 
  sunset\n\nNotes:\n\n\n\nLimits:\n\nTwo turkeys of either sex (archery and 
@@ -1459,7 +1459,7 @@ DESCRIPTION:Hours:\n\nOne-half hour before sunrise to one-half hour after
  unting deer or turkeys during the archery season may not be in possession 
  of a firearm. Some exceptions apply. See 3 CSR 10-7.432 and 3 CSR 10-7.455
   of the Wildlife Code of Missouri.
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/turkey-archery
@@ -1485,7 +1485,7 @@ BEGIN:VEVENT
 SUMMARY:Rabbit: Hunting
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20270216
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:71A5B94E-EA78-5EEA-AC3B-8B17AF1B4A3D
 DESCRIPTION:Hours:\n\nSunrise to sunset\n\nNotes:\n\nOnly cottontail and s
  wamp rabbits may be hunted. Jackrabbits are protected at all times and may
@@ -1542,7 +1542,7 @@ DESCRIPTION:Hours:\n\nSunrise to sunset\n\nNotes:\n\nOnly cottontail and s
  tion\, dogs may not be used during daylight hours in Butler\, Carter\, Den
  t\, Iron\, Madison\, Oregon\, Reynolds\, Ripley\, Shannon\, and Wayne coun
  ties.
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/rabbit-hunting
@@ -1615,7 +1615,7 @@ BEGIN:VEVENT
 SUMMARY:Turkey: Fall Firearms
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261101
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:1A53EFFA-7CAB-5E36-B9BA-5CFC4326C726
 DESCRIPTION:Hours:\n\nOne-half hour before sunrise to sunset\n\nNotes:\n\n
  Fall firearms turkey hunting is not permitted in Dunklin\, McDonald\, Miss
@@ -1634,7 +1634,7 @@ DESCRIPTION:Hours:\n\nOne-half hour before sunrise to sunset\n\nNotes:\n\n
  gs\n- Anyone hunting turkeys during the fall firearms turkey season may no
  t be in possession of both a firearm and a bow. Some exceptions apply. See
   3 CSR 10-7.455 of the Wildlife Code of Missouri.
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/turkey-fall-fire
@@ -1667,7 +1667,7 @@ BEGIN:VEVENT
 SUMMARY:Early Canada Goose and Brant: Hunting
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261012
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:E476C674-231A-52A3-907F-89F2970A54E9
 DESCRIPTION:Hours:\n\nOne-half hour before sunrise to sunset\n\nNotes:\n\n
  \n\nLimits:\n\nDaily limit: 3\nPossession limit: 9\nDaily and possession l
@@ -1687,7 +1687,7 @@ DESCRIPTION:Hours:\n\nOne-half hour before sunrise to sunset\n\nNotes:\n\n
   the water\n- Electronic calls or electronically activated calls\n- Any si
  ghting device that casts a beam of light on the game\n- Night vision or th
  ermal imagery equipment\n- Live decoys\n- Bait
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/early-canada-goo
@@ -1722,7 +1722,7 @@ BEGIN:VEVENT
 SUMMARY:Deer: Firearms: Antlerless Portions
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261012
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:6E20676D-9327-5F8E-B110-FD744724BA6F
 DESCRIPTION:Hours:\n\nOne-half hour before sunrise to one-half hour after 
  sunset\n\nNotes:\n\n- Only select counties are open to firearms hunting du
@@ -1753,7 +1753,7 @@ DESCRIPTION:Hours:\n\nOne-half hour before sunrise to one-half hour after
  ethods may be prohibited by local ordinances.\n- Motor driven conveyances 
  may not be used to take\, drive or molest wildlife. Deer may not be hunted
   from a boat with a motor attached.
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/deer-firearms-an
@@ -1804,7 +1804,7 @@ BEGIN:VEVENT
 SUMMARY:Bear: Season
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261031
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:55E57234-BB1F-509F-9710-87724BB522ED
 DESCRIPTION:Hours:\n\nOne-half hour before sunrise to one-half hour after 
  sunset\n\nNotes:\n\n\n\nLimits:\n\nOne black bear of either sex with the f
@@ -1819,7 +1819,7 @@ DESCRIPTION:Hours:\n\nOne-half hour before sunrise to one-half hour after
  ssed.\n- Only lone black bears may be harvested. You may not harvest a bea
  r that is with one or more other bears\, including female bears with cubs.
  \n\nAllowed Methods:\n\n\n\nProhibited Methods:\n\n
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/bear-season
@@ -1849,7 +1849,7 @@ BEGIN:VEVENT
 SUMMARY:Elk Hunting: Archery
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261026
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:EB2B6F68-2518-5776-B223-AB5674173662
 DESCRIPTION:Hours:\n\nOne-half (1/2) hour before sunrise to one-half (1/2)
   hour after sunset\n\nNotes:\n\nAntlered Elk Hunting permits can be used d
@@ -1868,7 +1868,7 @@ DESCRIPTION:Hours:\n\nOne-half (1/2) hour before sunrise to one-half (1/2)
   greater than seven feet (7’) in height\n- Archers hunting elk during th
  e archery portion may not be in possession of a firearm. Some exceptions a
  pply. See 3 CSR 10-7.705 of the Wildlife Code of Missouri.
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/elk-hunting-arch
@@ -1901,7 +1901,7 @@ BEGIN:VEVENT
 SUMMARY:Woodcock: Hunting
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261202
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:D46D9511-15B9-562C-913F-1BC37C4FCE2D
 DESCRIPTION:Hours:\n\nOne half hour before sunrise to sunset\n\nNotes:\n\n
  \n\nLimits:\n\nDaily limit: 3\nPossession limit: 9\n\nAllowed Methods:\n
@@ -1921,7 +1921,7 @@ DESCRIPTION:Hours:\n\nOne half hour before sunrise to sunset\n\nNotes:\n\n
   the surface of the water\n- Electronic calls or electronically activated 
  calls\n- Any sighting device that casts a beam of light on the game\n- Nig
  ht vision or thermal imagery equipment\n- Live decoys\n- Bait
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/woodcock-hunting
@@ -1955,7 +1955,7 @@ BEGIN:VEVENT
 SUMMARY:Deer: Firearms: Youth Portions
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261026
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:F0B34D28-DD8E-5A7C-99C8-554F8E122905
 DESCRIPTION:Hours:\n\nOne-half hour before sunrise to one-half hour after 
  sunset\n\nNotes:\n\n- To participate\, you must be at least 6 and no older
@@ -1988,7 +1988,7 @@ DESCRIPTION:Hours:\n\nOne-half hour before sunrise to one-half hour after
  al ordinances.\n- Motor driven conveyances may not be used to take\, drive
   or molest wildlife. Deer may not be hunted from a boat with a motor attac
  hed.
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/deer-firearms-yo
@@ -2040,7 +2040,7 @@ BEGIN:VEVENT
 SUMMARY:Ducks\, Coots\, and Geese Hunting: Youth: North Zone
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261026
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:4414B5DC-BF13-5A5E-8B11-9CF75B6671D3
 DESCRIPTION:Hours:\n\nOne-half hour before sunrise to sunset\n\nNotes:\n\n
  See the zone boundary map for areas in the north zone.\nRequirements: Any 
@@ -2072,7 +2072,7 @@ DESCRIPTION:Hours:\n\nOne-half hour before sunrise to sunset\n\nNotes:\n\n
  he surface of the water\n- Electronic calls or electronically activated ca
  lls\n- Any sighting device that casts a beam of light on the game\n- Night
   vision or thermal imagery equipment\n- Live decoys\n- Bait
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/ducks-coots-gees
@@ -2126,7 +2126,7 @@ BEGIN:VEVENT
 SUMMARY:Pheasant: Hunting: Youth
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261026
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:51E8798E-7275-5FC4-86F6-18FCB75F77B9
 DESCRIPTION:Hours:\n\n\n\nNotes:\n\nOpen to youths age 6 through 15. Youth
  s who are not hunter-education certified must hunt in the immediate presen
@@ -2138,7 +2138,7 @@ DESCRIPTION:Hours:\n\n\n\nNotes:\n\nOpen to youths age 6 through 15. Youth
  ring the November portion statewide and antlerless portion in open countie
  s\, shot must be no larger than No. 4. This restriction does not apply to 
  landowners hunting on land they own.\n\nProhibited Methods:\n\n
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/pheasant-hunting
@@ -2163,7 +2163,7 @@ BEGIN:VEVENT
 SUMMARY:Quail: Hunting: Youth
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261026
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:9E6325AA-3FA4-5968-98BA-83A8B8996074
 DESCRIPTION:Hours:\n\n\n\nNotes:\n\nOpen to youths age 6 through 15.\nYout
  h who are not hunter-education certified must hunt in the immediate presen
@@ -2173,7 +2173,7 @@ DESCRIPTION:Hours:\n\n\n\nNotes:\n\nOpen to youths age 6 through 15.\nYout
  he November portion statewide and antlerless portion in open counties\, sh
  ot must be no larger than No. 4. This restriction does not apply to landow
  ners hunting on land they own.\n\nProhibited Methods:\n\n
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/quail-hunting-yo
@@ -2196,7 +2196,7 @@ BEGIN:VEVENT
 SUMMARY:Ducks and Coots Hunting: North Zone
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261230
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:295DE246-4483-5A3F-8FB1-7F12D358A478
 DESCRIPTION:Hours:\n\nOne-half hour before sunrise to sunset\n\nNotes:\n\n
  See the zone boundary map for areas in the north zone.\n\nLimits:\n\nDucks
@@ -2220,7 +2220,7 @@ DESCRIPTION:Hours:\n\nOne-half hour before sunrise to sunset\n\nNotes:\n\n
  f the water\n- Electronic calls or electronically activated calls\n- Any s
  ighting device that casts a beam of light on the game\n- Night vision or t
  hermal imagery equipment\n- Live decoys\n- Bait
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/ducks-coots-hunt
@@ -2263,7 +2263,7 @@ BEGIN:VEVENT
 SUMMARY:Ducks\, Coots\, and Geese Hunting: Youth: Middle Zone
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261102
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:9BE75976-D2EC-5E28-932A-A3513C2794FE
 DESCRIPTION:Hours:\n\nOne-half hour before sunrise to sunset\n\nNotes:\n\n
  See the zone boundary map for areas in the middle zone.\nRequirements: Any
@@ -2295,7 +2295,7 @@ DESCRIPTION:Hours:\n\nOne-half hour before sunrise to sunset\n\nNotes:\n\n
  he surface of the water\n- Electronic calls or electronically activated ca
  lls\n- Any sighting device that casts a beam of light on the game\n- Night
   vision or thermal imagery equipment\n- Live decoys\n- Bait
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/ducks-coots-gees
@@ -2349,7 +2349,7 @@ BEGIN:VEVENT
 SUMMARY:Crow: Hunting
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20270304
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:569C7FE3-53C6-5590-9602-9C948A10692A
 DESCRIPTION:Hours:\n\nOne-half hour before sunrise to sunset\n\nNotes:\n\n
  \n\nLimits:\n\nDaily limit: Any number\nPossession limit: Any number\n\nAl
@@ -2361,7 +2361,7 @@ DESCRIPTION:Hours:\n\nOne-half hour before sunrise to sunset\n\nNotes:\n\n
  r rimfire cartridges or shot no larger than No. 4. This restriction does n
  ot apply to landowners hunting on land they own.\n\nProhibited Methods:\n
  \n
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/crow-hunting
@@ -2385,7 +2385,7 @@ BEGIN:VEVENT
 SUMMARY:Pheasant: Hunting
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20270116
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:099D93DA-1B80-5016-89F3-038E3FB31B7E
 DESCRIPTION:Hours:\n\n\n\nNotes:\n\nOnly male pheasants may be taken. A fo
  ot or fully-feathered head must be left attached during transportation and
@@ -2395,7 +2395,7 @@ DESCRIPTION:Hours:\n\n\n\nNotes:\n\nOnly male pheasants may be taken. A fo
  lerless portion in open counties\, shot must be no larger than No. 4. This
   restriction does not apply to landowners hunting on land they own.\n\nPro
  hibited Methods:\n\n
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/pheasant-hunting
@@ -2417,7 +2417,7 @@ BEGIN:VEVENT
 SUMMARY:Quail: Hunting
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20270116
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:D03C9B31-8696-52CC-B0AB-6559F5C98959
 DESCRIPTION:Hours:\n\n\n\nNotes:\n\n\n\nLimits:\n\nDaily limit: 8\nPossess
  ion limit: 16\n\nAllowed Methods:\n\n- Shotgun\n- Special Provision During
@@ -2425,7 +2425,7 @@ DESCRIPTION:Hours:\n\n\n\nNotes:\n\n\n\nLimits:\n\nDaily limit: 8\nPossess
  rless portion in open counties\, shot must be no larger than No. 4. This r
  estriction does not apply to landowners hunting on land they own.\n\nProhi
  bited Methods:\n\n
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/quail-hunting
@@ -2445,7 +2445,7 @@ BEGIN:VEVENT
 SUMMARY:Ducks and Coots Hunting: Middle Zone
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261214
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:E138BABD-EAA8-50E4-AA4F-FC9BA1EFB0B5
 DESCRIPTION:Hours:\n\nOne-half hour before sunrise to sunset\n\nNotes:\n\n
  See the zone boundary map for areas in the middle zone.\n\nLimits:\n\nDuck
@@ -2469,7 +2469,7 @@ DESCRIPTION:Hours:\n\nOne-half hour before sunrise to sunset\n\nNotes:\n\n
  of the water\n- Electronic calls or electronically activated calls\n- Any 
  sighting device that casts a beam of light on the game\n- Night vision or 
  thermal imagery equipment\n- Live decoys\n- Bait
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/ducks-coots-hunt
@@ -2512,7 +2512,7 @@ BEGIN:VEVENT
 SUMMARY:Goose (Canada\, Brant\, White-Fronted\, Snow\, Ross's): Hunting
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20270207
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:3C99F2C3-E5D6-525F-87A5-7F1BD0AB1F6C
 DESCRIPTION:Hours:\n\nOne-half hour before sunrise to sunset\n\nNotes:\n\n
  \n\nLimits:\n\nCanada geese and brant\nDaily limit: 3\nPossession limit: 9
@@ -2534,7 +2534,7 @@ DESCRIPTION:Hours:\n\nOne-half hour before sunrise to sunset\n\nNotes:\n\n
  water\n- Electronic calls or electronically activated calls\n- Any sightin
  g device that casts a beam of light on the game\n- Night vision or thermal
   imagery equipment\n- Live decoys\n- Bait
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/goose-canada-bra
@@ -2573,7 +2573,7 @@ BEGIN:VEVENT
 SUMMARY:Deer: Firearms: November Portion
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261125
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:5C9AC027-0D95-5A76-992E-DB8352909E06
 DESCRIPTION:Hours:\n\nOne-half hour before sunrise to one-half hour after 
  sunset\n\nNotes:\n\n- If you harvest a deer from designated counties on op
@@ -2620,7 +2620,7 @@ DESCRIPTION:Hours:\n\nOne-half hour before sunrise to one-half hour after
  al ordinances.\n- Motor driven conveyances may not be used to take\, drive
   or molest wildlife. Deer may not be hunted from a boat with a motor attac
  hed.
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/deer-firearms-no
@@ -2692,7 +2692,7 @@ BEGIN:VEVENT
 SUMMARY:Badger: Hunting and Trapping
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20270201
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:CF65D2E3-4AF4-5A0B-A968-8F82049F52BA
 DESCRIPTION:Hours:\n\n\n\nNotes:\n\n\n\nLimits:\n\nDaily limit: Any number
  \nPossession limit: Any number\n\nAllowed Methods:\n\n- Pistols\, revolver
@@ -2756,7 +2756,7 @@ DESCRIPTION:Hours:\n\n\n\nNotes:\n\n\n\nLimits:\n\nDaily limit: Any number
   roadways.\n- Traps may not be placed or set before midnight of the first 
  day of the applicable trapping season and must be removed by midnight of t
  he last day of the applicable trapping season.\n-
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/badger-hunting-t
@@ -2841,7 +2841,7 @@ BEGIN:VEVENT
 SUMMARY:Beaver and Nutria: Trapping
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20270401
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:ACDAD23F-089F-5861-90A1-B053D3AE62BF
 DESCRIPTION:Hours:\n\n\n\nNotes:\n\n\n\nLimits:\n\nDaily limit: Any number
  \nPossession limit: Any number\n\nAllowed Methods:\n\n- Traps must have sm
@@ -2865,7 +2865,7 @@ DESCRIPTION:Hours:\n\n\n\nNotes:\n\n\n\nLimits:\n\nDaily limit: Any number
  c roadways.\n- Traps may not be placed or set before midnight of the first
   day of the applicable trapping season and must be removed by midnight of 
  the last day of the applicable trapping season.\n-
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/beaver-nutria-tr
@@ -2905,7 +2905,7 @@ BEGIN:VEVENT
 SUMMARY:Bobcat: Hunting and Trapping
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20270301
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:CA6A7552-33E1-5A40-BCFC-9A1F5188C3F3
 DESCRIPTION:Hours:\n\n\n\nNotes:\n\nBobcat pelts must be registered or tag
  ged. Tagged bobcats and otters or their pelts may be possessed by the take
@@ -2971,7 +2971,7 @@ DESCRIPTION:Hours:\n\n\n\nNotes:\n\nBobcat pelts must be registered or tag
  raps may not be placed or set before midnight of the first day of the appl
  icable trapping season and must be removed by midnight of the last day of 
  the applicable trapping season.\n-
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/bobcat-hunting-t
@@ -3057,7 +3057,7 @@ BEGIN:VEVENT
 SUMMARY:Coyote: Trapping
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20270301
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:CA900936-4BF6-565E-91EA-E69D1A00F832
 DESCRIPTION:Hours:\n\n\n\nNotes:\n\nExtended trapping season on private la
  nd from March 1 to April 14. Only foot-hold traps\, foot-enclosing traps\,
@@ -3083,7 +3083,7 @@ DESCRIPTION:Hours:\n\n\n\nNotes:\n\nExtended trapping season on private la
  adways.\n- Traps may not be placed or set before midnight of the first day
   of the applicable trapping season and must be removed by midnight of the 
  last day of the applicable trapping season.\n-
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/coyote-trapping
@@ -3124,7 +3124,7 @@ BEGIN:VEVENT
 SUMMARY:Fox (Red or Gray): Hunting and Trapping
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20270201
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:18A38073-BEF7-5891-B062-6EFDB2FFD26C
 DESCRIPTION:Hours:\n\n\n\nNotes:\n\n\n\nLimits:\n\nDaily limit: Any number
  \nPossession limit: Any number\n\nAllowed Methods:\n\n- Pistols\, revolver
@@ -3188,7 +3188,7 @@ DESCRIPTION:Hours:\n\n\n\nNotes:\n\n\n\nLimits:\n\nDaily limit: Any number
   roadways.\n- Traps may not be placed or set before midnight of the first 
  day of the applicable trapping season and must be removed by midnight of t
  he last day of the applicable trapping season.\n-
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/fox-red-or-gray-
@@ -3273,7 +3273,7 @@ BEGIN:VEVENT
 SUMMARY:Mink: Trapping
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20270301
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:450CD067-098A-5807-B410-88D8B07F8A5D
 DESCRIPTION:Hours:\n\n\n\nNotes:\n\n\n\nLimits:\n\nDaily limit: Any number
  \nPossession limit: Any number\n\nAllowed Methods:\n\n- Traps must have sm
@@ -3297,7 +3297,7 @@ DESCRIPTION:Hours:\n\n\n\nNotes:\n\n\n\nLimits:\n\nDaily limit: Any number
  c roadways.\n- Traps may not be placed or set before midnight of the first
   day of the applicable trapping season and must be removed by midnight of 
  the last day of the applicable trapping season.\n-
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/mink-trapping
@@ -3336,7 +3336,7 @@ BEGIN:VEVENT
 SUMMARY:Opossum: Hunting and Trapping
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20270301
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:BECA7591-04B2-577A-A964-E51DDF2839DD
 DESCRIPTION:Hours:\n\n\n\nNotes:\n\nExtended trapping season on private la
  nd from March 1 to April 14.\n\nLimits:\n\nDaily limit: Any number\nPosses
@@ -3401,7 +3401,7 @@ DESCRIPTION:Hours:\n\n\n\nNotes:\n\nExtended trapping season on private la
  ys.\n- Traps may not be placed or set before midnight of the first day of 
  the applicable trapping season and must be removed by midnight of the last
   day of the applicable trapping season.\n-
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/opossum-hunting-
@@ -3487,7 +3487,7 @@ BEGIN:VEVENT
 SUMMARY:Otter and Muskrat: Trapping
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20270301
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:EBCB1E3E-52BC-5A95-9D26-6F3A60A5BD85
 DESCRIPTION:Hours:\n\n\n\nNotes:\n\n\n\nLimits:\n\nDaily limit: Any number
  \nPossession limit: Any number\n\nAllowed Methods:\n\n- Traps must have sm
@@ -3511,7 +3511,7 @@ DESCRIPTION:Hours:\n\n\n\nNotes:\n\n\n\nLimits:\n\nDaily limit: Any number
  c roadways.\n- Traps may not be placed or set before midnight of the first
   day of the applicable trapping season and must be removed by midnight of 
  the last day of the applicable trapping season.\n-
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/otter-muskrat-tr
@@ -3551,7 +3551,7 @@ BEGIN:VEVENT
 SUMMARY:Rabbit: Trapping
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20270201
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:C2F4E896-2422-5D80-B527-27F7414365A8
 DESCRIPTION:Hours:\n\n\n\nNotes:\n\nJackrabbits may not be taken at any ti
  me.\nCarcasses may not be sold.\nYou may take rabbits with a cage-type tra
@@ -3581,7 +3581,7 @@ DESCRIPTION:Hours:\n\n\n\nNotes:\n\nJackrabbits may not be taken at any ti
  ed or set before midnight of the first day of the applicable trapping seas
  on and must be removed by midnight of the last day of the applicable trapp
  ing season.\n-
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/rabbit-trapping
@@ -3626,7 +3626,7 @@ BEGIN:VEVENT
 SUMMARY:Raccoon: Hunting and Trapping
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20270301
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:75EE970D-901B-5B3A-8DE3-D33844B083D7
 DESCRIPTION:Hours:\n\n\n\nNotes:\n\nArtificial lights are allowed when hun
  ting raccoons if raccoons are treed with the aid of dogs.\nFrom August 1 t
@@ -3694,7 +3694,7 @@ DESCRIPTION:Hours:\n\n\n\nNotes:\n\nArtificial lights are allowed when hun
   or set before midnight of the first day of the applicable trapping season
   and must be removed by midnight of the last day of the applicable trappin
  g season.\n-
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/raccoon-hunting-
@@ -3782,7 +3782,7 @@ BEGIN:VEVENT
 SUMMARY:Striped Skunk: Hunting and Trapping
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20270301
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:6B20703E-CDFE-5EEB-B223-1BBDA711B7B0
 DESCRIPTION:Hours:\n\n\n\nNotes:\n\nExtended trapping season on private la
  nd from March 1 to April 14.\n\nLimits:\n\nDaily limit: Any number\nPosse
@@ -3847,7 +3847,7 @@ DESCRIPTION:Hours:\n\n\n\nNotes:\n\nExtended trapping season on private la
  ays.\n- Traps may not be placed or set before midnight of the first day of
   the applicable trapping season and must be removed by midnight of the las
  t day of the applicable trapping season.\n-
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/striped-skunk-hu
@@ -3933,7 +3933,7 @@ BEGIN:VEVENT
 SUMMARY:Ducks\, Coots\, and Geese Hunting: Youth: South Zone
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261123
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:0B860C0F-D0D5-5FA4-98BF-43927E7B4213
 DESCRIPTION:Hours:\n\nOne-half hour before sunrise to sunset\n\nNotes:\n\n
  See the zone boundary map for areas in the south zone.\nRequirements: Any 
@@ -3965,7 +3965,7 @@ DESCRIPTION:Hours:\n\nOne-half hour before sunrise to sunset\n\nNotes:\n\n
  e surface of the water\n- Electronic calls or electronically activated cal
  ls\n- Any sighting device that casts a beam of light on the game\n- Night 
  vision or thermal imagery equipment\n- Live decoys\n- Bait
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/ducks-coots-gees
@@ -4019,7 +4019,7 @@ BEGIN:VEVENT
 SUMMARY:Deer: Archery
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20270116
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:304467EA-9628-5A62-9CD7-6F88CC9448DF
 DESCRIPTION:Hours:\n\nOne-half hour before sunrise to one-half hour after 
  sunset\n\nNotes:\n\n\n\nLimits:\n\nMissouri Residents\n- You may take two 
@@ -4053,7 +4053,7 @@ DESCRIPTION:Hours:\n\nOne-half hour before sunrise to one-half hour after
  \n- Archers hunting deer or turkeys during the archery season may not be i
  n possession of a firearm. Some exceptions apply. See 3 CSR 10-7.432 and 3
   CSR 10-7.455 of the Wildlife Code of Missouri.
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/deer-archery
@@ -4107,7 +4107,7 @@ BEGIN:VEVENT
 SUMMARY:Turkey: Archery
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20270116
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:1C493676-82B6-593C-9015-BFA9A714CA71
 DESCRIPTION:Hours:\n\nOne-half hour before sunrise to one-half hour after 
  sunset\n\nNotes:\n\n\n\nLimits:\n\nTwo turkeys of either sex (archery and 
@@ -4121,7 +4121,7 @@ DESCRIPTION:Hours:\n\nOne-half hour before sunrise to one-half hour after
  unting deer or turkeys during the archery season may not be in possession 
  of a firearm. Some exceptions apply. See 3 CSR 10-7.432 and 3 CSR 10-7.455
   of the Wildlife Code of Missouri.
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/turkey-archery
@@ -4144,10 +4144,77 @@ X-ALT-DESC;FMTTYPE=text/html:<div><p><strong>Hours:</strong></p><div><p>On
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Ducks and Coots Hunting: South Zone
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261130
+DTSTAMP:20261210T214922Z
+UID:06CAC0AE-8B07-5178-8442-BBD46AA49A6A
+DESCRIPTION:Hours:\n\nOne-half hour before sunrise to sunset\n\nNotes:\n\n
+ See the zone boundary map for areas in the south zone.\n\nLimits:\n\nDucks
+ : Daily limit of 6 with species restrictions below\, possession limit of 1
+ 8\nMallards: 4 (no more than 2 females)\nScaup: 2 scaup for first 45 days 
+ and 1 scaup for last 15 days\nWood ducks: 3\nHooded mergansers: 2\nRedhead
+ s: 2\nCanvasback: 2\nBlack duck: 2\nMottled duck: 1\n​Pintails: 3\nCoots
+ : Daily limit of 15\, possession limit of 45.\n\nAllowed Methods:\n\n- Sho
+ tguns\, 10 gauge or smaller. Must not hold more than 3 shells in the magaz
+ ine and chamber combined. Use nontoxic shot only.\n- Hunting dogs\n- Motor
+  boats or sailboats may be used\, but only if the motor has been shut off 
+ and/or the sails furled\, and the boat’s progress therefrom has stopped.
+ \n\nProhibited Methods:\n\n- Lead shot or other shot that has not been lis
+ ted as nontoxic by the U.S. Fish and Wildlife Service.\n- Rifles and pisto
+ ls\n- Firearms that propel a single projectile at one discharge\n- Punt gu
+ ns\, battery guns\, swivel guns\, fully automatic firearms\, traps\, snare
+ s\, nets\, fish hooks\, poisons\, drugs\, explosives\, and stupefying subs
+ tances\n- Motor vehicles or aircraft. Paraplegics and people missing one o
+ r both legs may hunt from a stationary vehicle\n- Sink boxes or any other 
+ type of low-floating device that conceals the hunter beneath the surface o
+ f the water\n- Electronic calls or electronically activated calls\n- Any s
+ ighting device that casts a beam of light on the game\n- Night vision or t
+ hermal imagery equipment\n- Live decoys\n- Bait
+LAST-MODIFIED:20261210T214922Z
+ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
+TRANSP:TRANSPARENT
+URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/ducks-coots-hunt
+ ing-south-zone
+X-ALT-DESC;FMTTYPE=text/html:<div><p><strong>Hours:</strong></p><div><p>On
+ e-half hour before sunrise to sunset</p></div></div><div><p><strong>Notes:
+ </strong></p><div><p><a href="https://mdc.mo.gov/hunting-trapping/species/
+ waterfowl/duck-zones">See the zone boundary map for areas in the south zon
+ e.</a></p></div></div><div><p><strong>Limits:</strong></p><div><p><strong>
+ Ducks:</strong> <strong>Daily limit</strong> of 6 with species restriction
+ s below\, <strong>possession limit </strong>of 18<br/><strong>Mallards:</s
+ trong> 4 (no more than 2 females)<br/><strong>Scaup:</strong> 2 scaup for 
+ first 45 days and 1 scaup for last 15 days<br/><strong>Wood ducks:</strong
+ > 3<br/><strong>Hooded mergansers:</strong> 2<br/><strong>Redheads:</stron
+ g> 2<br/><strong>Canvasback:</strong> 2<br/><strong>Black duck:</strong> 2
+ <br/><strong>Mottled duck:</strong> 1<br/>​<strong>Pintails:</strong> 3<
+ /p><p><strong>Coots: Daily limit</strong> of 15\, <strong>possession limit
+ </strong> of 45.</p></div></div><div><p><strong>Allowed Methods:</strong><
+ /p><ul><li><p>Shotguns\, 10 gauge or smaller. Must not hold more than 3 sh
+ ells in the magazine and chamber combined. Use nontoxic shot only.</p></li
+ ><li><p>Hunting dogs</p></li><li><p>Motor boats or sailboats may be used\,
+  but only if the motor has been shut off and/or the sails furled\, and the
+  boat’s progress therefrom has stopped.</p></li></ul></div><div><p><stro
+ ng>Prohibited Methods:</strong></p><ul><li><p>Lead shot or other shot that
+  has not been listed as nontoxic by the U.S. Fish and Wildlife Service.</p
+ ></li><li><p>Rifles and pistols</p></li><li><p>Firearms that propel a sing
+ le projectile at one discharge</p></li><li><p>Punt guns\, battery guns\, s
+ wivel guns\, fully automatic firearms\, traps\, snares\, nets\, fish hooks
+ \, poisons\, drugs\, explosives\, and stupefying substances</p></li><li><p
+ >Motor vehicles or aircraft. Paraplegics and people missing one or both le
+ gs may hunt from a stationary vehicle</p></li><li><p>Sink boxes or any oth
+ er type of low-floating device that conceals the hunter beneath the surfac
+ e of the water</p></li><li><p>Electronic calls or electronically activated
+  calls</p></li><li><p>Any sighting device that casts a beam of light on th
+ e game</p></li><li><p>Night vision or thermal imagery equipment</p></li><l
+ i><p>Live decoys</p></li><li><p>Bait</p></li></ul></div>
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Deer: Firearms: Youth Portions
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261130
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:0B7904A6-213B-5581-B0F9-31F516A016B5
 DESCRIPTION:Hours:\n\nOne-half hour before sunrise to one-half hour after 
  sunset\n\nNotes:\n\n- To participate\, you must be at least 6 and no older
@@ -4180,7 +4247,7 @@ DESCRIPTION:Hours:\n\nOne-half hour before sunrise to one-half hour after
  al ordinances.\n- Motor driven conveyances may not be used to take\, drive
   or molest wildlife. Deer may not be hunted from a boat with a motor attac
  hed.
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/deer-firearms-yo
@@ -4232,13 +4299,13 @@ BEGIN:VEVENT
 SUMMARY:Dove: Falconry
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261217
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:BDB9903E-269B-5CB7-9683-EFFA9F0D88E8
 DESCRIPTION:Hours:\n\nOne-half hour before sunrise to sunset\n\nNotes:\n\n
  \n\nLimits:\n\nDaily limit: 3\nPossession limit: 9\nAny ducks\, coots\, or
   mergansers taken by falconers must be included in these limits.\n\nAllowe
  d Methods:\n\n\n\nProhibited Methods:\n\n
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/dove-falconry
@@ -4256,7 +4323,7 @@ BEGIN:VEVENT
 SUMMARY:Deer: Firearms: Antlerless Portions
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261214
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:FCEB4C93-A20F-5325-B586-33FF43DF11D2
 DESCRIPTION:Hours:\n\nOne-half hour before sunrise to one-half hour after 
  sunset\n\nNotes:\n\n- Only select counties are open to firearms hunting du
@@ -4287,7 +4354,7 @@ DESCRIPTION:Hours:\n\nOne-half hour before sunrise to one-half hour after
  ethods may be prohibited by local ordinances.\n- Motor driven conveyances 
  may not be used to take\, drive or molest wildlife. Deer may not be hunted
   from a boat with a motor attached.
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/deer-firearms-an
@@ -4335,10 +4402,77 @@ X-ALT-DESC;FMTTYPE=text/html:<div><p><strong>Hours:</strong></p><div><p>On
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Ducks and Coots Hunting: South Zone
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20270201
+DTSTAMP:20261210T214922Z
+UID:CEBE43FB-4554-5B37-BA0D-77F5C37C34FA
+DESCRIPTION:Hours:\n\nOne-half hour before sunrise to sunset\n\nNotes:\n\n
+ See the zone boundary map for areas in the south zone.\n\nLimits:\n\nDucks
+ : Daily limit of 6 with species restrictions below\, possession limit of 1
+ 8\nMallards: 4 (no more than 2 females)\nScaup: 2 scaup for first 45 days 
+ and 1 scaup for last 15 days\nWood ducks: 3\nHooded mergansers: 2\nRedhead
+ s: 2\nCanvasback: 2\nBlack duck: 2\nMottled duck: 1\n​Pintails: 3\nCoots
+ : Daily limit of 15\, possession limit of 45.\n\nAllowed Methods:\n\n- Sho
+ tguns\, 10 gauge or smaller. Must not hold more than 3 shells in the magaz
+ ine and chamber combined. Use nontoxic shot only.\n- Hunting dogs\n- Motor
+  boats or sailboats may be used\, but only if the motor has been shut off 
+ and/or the sails furled\, and the boat’s progress therefrom has stopped.
+ \n\nProhibited Methods:\n\n- Lead shot or other shot that has not been lis
+ ted as nontoxic by the U.S. Fish and Wildlife Service.\n- Rifles and pisto
+ ls\n- Firearms that propel a single projectile at one discharge\n- Punt gu
+ ns\, battery guns\, swivel guns\, fully automatic firearms\, traps\, snare
+ s\, nets\, fish hooks\, poisons\, drugs\, explosives\, and stupefying subs
+ tances\n- Motor vehicles or aircraft. Paraplegics and people missing one o
+ r both legs may hunt from a stationary vehicle\n- Sink boxes or any other 
+ type of low-floating device that conceals the hunter beneath the surface o
+ f the water\n- Electronic calls or electronically activated calls\n- Any s
+ ighting device that casts a beam of light on the game\n- Night vision or t
+ hermal imagery equipment\n- Live decoys\n- Bait
+LAST-MODIFIED:20261210T214922Z
+ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
+TRANSP:TRANSPARENT
+URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/ducks-coots-hunt
+ ing-south-zone
+X-ALT-DESC;FMTTYPE=text/html:<div><p><strong>Hours:</strong></p><div><p>On
+ e-half hour before sunrise to sunset</p></div></div><div><p><strong>Notes:
+ </strong></p><div><p><a href="https://mdc.mo.gov/hunting-trapping/species/
+ waterfowl/duck-zones">See the zone boundary map for areas in the south zon
+ e.</a></p></div></div><div><p><strong>Limits:</strong></p><div><p><strong>
+ Ducks:</strong> <strong>Daily limit</strong> of 6 with species restriction
+ s below\, <strong>possession limit </strong>of 18<br/><strong>Mallards:</s
+ trong> 4 (no more than 2 females)<br/><strong>Scaup:</strong> 2 scaup for 
+ first 45 days and 1 scaup for last 15 days<br/><strong>Wood ducks:</strong
+ > 3<br/><strong>Hooded mergansers:</strong> 2<br/><strong>Redheads:</stron
+ g> 2<br/><strong>Canvasback:</strong> 2<br/><strong>Black duck:</strong> 2
+ <br/><strong>Mottled duck:</strong> 1<br/>​<strong>Pintails:</strong> 3<
+ /p><p><strong>Coots: Daily limit</strong> of 15\, <strong>possession limit
+ </strong> of 45.</p></div></div><div><p><strong>Allowed Methods:</strong><
+ /p><ul><li><p>Shotguns\, 10 gauge or smaller. Must not hold more than 3 sh
+ ells in the magazine and chamber combined. Use nontoxic shot only.</p></li
+ ><li><p>Hunting dogs</p></li><li><p>Motor boats or sailboats may be used\,
+  but only if the motor has been shut off and/or the sails furled\, and the
+  boat’s progress therefrom has stopped.</p></li></ul></div><div><p><stro
+ ng>Prohibited Methods:</strong></p><ul><li><p>Lead shot or other shot that
+  has not been listed as nontoxic by the U.S. Fish and Wildlife Service.</p
+ ></li><li><p>Rifles and pistols</p></li><li><p>Firearms that propel a sing
+ le projectile at one discharge</p></li><li><p>Punt guns\, battery guns\, s
+ wivel guns\, fully automatic firearms\, traps\, snares\, nets\, fish hooks
+ \, poisons\, drugs\, explosives\, and stupefying substances</p></li><li><p
+ >Motor vehicles or aircraft. Paraplegics and people missing one or both le
+ gs may hunt from a stationary vehicle</p></li><li><p>Sink boxes or any oth
+ er type of low-floating device that conceals the hunter beneath the surfac
+ e of the water</p></li><li><p>Electronic calls or electronically activated
+  calls</p></li><li><p>Any sighting device that casts a beam of light on th
+ e game</p></li><li><p>Night vision or thermal imagery equipment</p></li><l
+ i><p>Live decoys</p></li><li><p>Bait</p></li></ul></div>
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Elk Hunting: Firearms
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261221
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:98851FAB-174A-5EF2-929F-6356E4825120
 DESCRIPTION:Hours:\n\nOne-half (1/2) hour before sunrise to one-half (1/2)
   hour after sunset\n\nNotes:\n\nAntlered Elk Hunting Permits can be used d
@@ -4367,7 +4501,7 @@ DESCRIPTION:Hours:\n\nOne-half (1/2) hour before sunrise to one-half (1/2)
  lk while they are in a stream or other body of water\n- Hunting within any
   area enclosed by a fence greater than seven feet (7’) in height\n- Addi
  tional methods may be prohibited by local ordinances.
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/elk-hunting-fire
@@ -4411,7 +4545,7 @@ BEGIN:VEVENT
 SUMMARY:Ducks and Coots Hunting: Middle Zone
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20270111
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:34D04E47-46A2-5526-9B06-B8E90704DCD1
 DESCRIPTION:Hours:\n\nOne-half hour before sunrise to sunset\n\nNotes:\n\n
  See the zone boundary map for areas in the middle zone.\n\nLimits:\n\nDuck
@@ -4435,7 +4569,7 @@ DESCRIPTION:Hours:\n\nOne-half hour before sunrise to sunset\n\nNotes:\n\n
  of the water\n- Electronic calls or electronically activated calls\n- Any 
  sighting device that casts a beam of light on the game\n- Night vision or 
  thermal imagery equipment\n- Live decoys\n- Bait
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/ducks-coots-hunt
@@ -4478,7 +4612,7 @@ BEGIN:VEVENT
 SUMMARY:Deer: Firearms: Alternative Methods
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20270106
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:22A13E39-DF34-5AC8-BF95-5BDA283B7921
 DESCRIPTION:Hours:\n\nOne-half hour before sunrise to one-half hour after 
  sunset\n\nNotes:\n\n\n\nLimits:\n\nMissouri Residents\n- You may take two 
@@ -4524,7 +4658,7 @@ DESCRIPTION:Hours:\n\nOne-half hour before sunrise to one-half hour after
  yances may not be used to take\, drive or molest wildlife. Deer may not be
   hunted from a boat with a motor attached.\n- Additional methods may be pr
  ohibited by local ordinances.
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/deer-firearms-al
@@ -4592,7 +4726,7 @@ BEGIN:VEVENT
 SUMMARY:Light Goose Conservation Order
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270501
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:E88EC4D8-FB5C-5DC8-A0B2-E2E8DC3CF30E
 DESCRIPTION:Hours:\n\nOne-half hour before sunrise to one-half hour after 
  sunset\n\nNotes:\n\nHunting is limited to snow geese\, blue geese\, and Ro
@@ -4612,7 +4746,7 @@ DESCRIPTION:Hours:\n\nOne-half hour before sunrise to one-half hour after
   other type of low-floating device that conceals the hunter beneath the su
  rface of the water\n- Any sighting device that casts a beam of light on th
  e game\n- Night vision or thermal imagery equipment\n- Live decoys\n- Bait
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/light-goose-cons
@@ -4648,7 +4782,7 @@ BEGIN:VEVENT
 SUMMARY:Ducks\, Coots\, and Mergansers: Falconry
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270311
-DTSTAMP:20261210T214040Z
+DTSTAMP:20261210T214922Z
 UID:60C889FE-52AD-5D08-B222-05B8137A0FC5
 DESCRIPTION:Hours:\n\nSunrise to sunset during the September teal season\,
   one-half hour before sunrise to sunset during the remaining seasons.\n\nN
@@ -4657,7 +4791,7 @@ DESCRIPTION:Hours:\n\nSunrise to sunset during the September teal season\,
  s\, combined total of doves\, ducks\, and coots.\nPossession limit: 9 bird
  s\, combined total of doves\, ducks\, and coots.\n\nAllowed Methods:\n\n\n
  \nProhibited Methods:\n\n
-LAST-MODIFIED:20261210T214040Z
+LAST-MODIFIED:20261210T214922Z
 ORGANIZER;CN="Missouri Dept of Conservation":mailto:webmaster@mdc.mo.gov
 TRANSP:TRANSPARENT
 URL;VALUE=URI:https://mdc.mo.gov/hunting-trapping/seasons/ducks-coots-merg
